@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am a Web Engineer with a strong focus on building scalable, efficient, and user-friendly web applications. I specialize in modern web technologies and enjoy turning complex problems into clean, maintainable solutions. Always eager to learn and adapt to new tools and frameworks.
+I am an AI Engineer with a strong focus on building scalable, efficient, and user-friendly AI systems. I specialize in modern AI technologies and enjoy turning complex problems into clean, maintainable solutions. Always eager to learn and adapt to new tools and frameworks.
 
 
 ## 🌐 Socials:
